@@ -5,7 +5,8 @@ document.addEventListener('DOMContentLoaded', () => {
         "Take Away Colaborador": 3,
         "Sopa": 1.5,
         "Sopa mensal": 22,
-        "Refeição externo": 5
+        "Refeição externo": 5,
+        "Refeição Semanal Voluntário Verão filho colaborador": 5
     };
 
     // Seleção dos elementos do DOM
