@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
         "Refeição colaborador": 5.5,
         "Refeição externo": 5.5,
         "Sopa": 3,
-        "Embalagem takeaway": 0.5;
+        "Embalagem takeaway": 0.5,
         "Sopa pacote mensal": 55,
         "Refeição filho colaborador": 4;
     };
