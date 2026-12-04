@@ -2,11 +2,12 @@
 document.addEventListener('DOMContentLoaded', () => {
     // Objeto com os preços dos itens
     const itemPrices = {
-        "Take Away Colaborador": 3,
-        "Sopa": 1.5,
-        "Sopa mensal": 22,
-        "Refeição externo": 5,
-        "Refeição Semanal Voluntário Verão filho colaborador": 5
+        "Refeição Colaborador": 5.5,
+        "Refeição externo": 5.5,
+        "Sopa": 3,
+        "Embalagem takeaway": 0.5;
+        "Sopa pacote mensal": 55,
+        "Refeição Filho colaborador": 4;
     };
 
     // Seleção dos elementos do DOM
